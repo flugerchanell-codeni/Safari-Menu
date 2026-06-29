@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Hookah | Safari Lounge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="langTop">
+<div class="langCurrent" onclick="toggleLang()">
+<span id="currentLang">EN</span>
+</div>
+<div class="langDropdown" id="langDropdown">
+<div onclick="setLang('en')">EN</div>
+<div onclick="setLang('ru')">RU</div>
+</div>
+</div>
+<section class="menuPage">
+<h1>SAFARI LOUNGE</h1>
+<h2 data-ru="Кальяны" data-en="Hookah">Hookah</h2>
+
+<div class="card">
+<div class="item">
+<span class="name" data-ru="Кальян" data-en="Hookah">Hookah</span>
+<span class="price">1500</span>
+</div>
+<div class="item">
+<span class="name" data-ru="Кальян на ананасе / арбузе" data-en="Hookah on Pineapple / Watermelon">Hookah on Pineapple / Watermelon</span>
+<span class="price">2500</span>
+</div>
+<div class="item">
+<span class="name" data-ru="Кальян на грейпфруте" data-en="Hookah on Grapefruit">Hookah on Grapefruit</span>
+<span class="price">2300</span>
+</div>
+</div>
+
+<a href="index.html#menu" class="backLuxury" data-ru="Назад" data-en="Back">Back</a>
+</section>
+<script src="script.js"></script>
+</body>
+</html>

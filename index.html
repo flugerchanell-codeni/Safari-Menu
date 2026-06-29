@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Safari Lounge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+<div class="langTop">
+<div class="langCurrent" onclick="toggleLang()">
+<span id="currentLang">EN</span>
+</div>
+<div class="langDropdown" id="langDropdown">
+<div onclick="setLang('en')">EN</div>
+<div onclick="setLang('ru')">RU</div>
+</div>
+</div>
+<div class="content">
+<h1>SAFARI LOUNGE</h1>
+<p data-ru="Бангтао • Пхукет" data-en="Bangtao • Phuket">Bangtao • Phuket</p>
+<div class="scrollHint" data-ru="Листайте к меню" data-en="Swipe to Menu">Swipe to Menu</div>
+</div>
+</header>
+
+<section class="menu" id="menu">
+<h2 data-ru="Меню" data-en="Menu">Menu</h2>
+
+<a href="hookah.html" class="navBtn" data-ru="Кальяны" data-en="Hookah">Hookah</a>
+<a href="drinks.html" class="navBtn" data-ru="Напитки" data-en="Drinks">Drinks</a>
+<a href="food.html" class="navBtn" data-ru="Еда" data-en="Food">Food</a>
+<a href="desserts.html" class="navBtn" data-ru="Десерты" data-en="Desserts">Desserts</a>
+<a href="alcohol.html" class="navBtn" data-ru="Алкоголь" data-en="Alcohol">Alcohol</a>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

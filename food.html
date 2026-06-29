@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Food | Safari Lounge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="langTop">
+<div class="langCurrent" onclick="toggleLang()">
+<span id="currentLang">EN</span>
+</div>
+<div class="langDropdown" id="langDropdown">
+<div onclick="setLang('en')">EN</div>
+<div onclick="setLang('ru')">RU</div>
+</div>
+</div>
+
+<section class="menuPage">
+<h1>SAFARI LOUNGE</h1>
+<h2 data-ru="Еда" data-en="Food">Food</h2>
+
+<h3 class="categoryTitle" data-ru="Классические роллы" data-en="Classic Rolls">Classic Rolls</h3>
+<div class="card">
+
+<div class="item">
+<span class="name" data-ru="Филадельфия с огурцом" data-en="Philadelphia with Cucumber">Philadelphia with Cucumber</span>
+<span class="price">600</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Калифорния" data-en="California">California</span>
+<span class="price">400</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Ролл с угрем" data-en="Eel Roll">Eel Roll</span>
+<span class="price">600</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Ролл с креветкой" data-en="Shrimp Roll">Shrimp Roll</span>
+<span class="price">400</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Ролл спайси тунец" data-en="Spicy Tuna Roll">Spicy Tuna Roll</span>
+<span class="price">350</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Маки с тунцом" data-en="Tuna Maki">Tuna Maki</span>
+<span class="price">300</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Маки с лососем" data-en="Salmon Maki">Salmon Maki</span>
+<span class="price">300</span>
+</div>
+
+</div>
+
+<h3 class="categoryTitle" data-ru="Закуски" data-en="Appetizers">Appetizers</h3>
+<div class="card">
+
+<div class="item">
+<span class="name" data-ru="Креветки темпура" data-en="Shrimp Tempura">Shrimp Tempura</span>
+<span class="price">500</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Картофель фри" data-en="French Fries">French Fries</span>
+<span class="price">200</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Куриные байтсы" data-en="Chicken Bites">Chicken Bites</span>
+<span class="price">300</span>
+</div>
+
+<div class="item">
+<span class="name" data-ru="Луковые кольца" data-en="Onion Rings">Onion Rings</span>
+<span class="price">200</span>
+</div>
+
+</div>
+
+<a href="index.html#menu" class="backLuxury" data-ru="Назад" data-en="Back">Back</a>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
